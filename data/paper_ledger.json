@@ -3,16 +3,16 @@
     "start": "2026-11-05",
     "capital": 500000.0,
     "lots": 1,
-    "asof": "2026-12-02",
-    "equity": 425185.0,
-    "ret_pct": -14.963000000000005,
+    "asof": "2026-12-03",
+    "equity": 437785.0,
+    "ret_pct": -12.443000000000005,
     "mdd_pct": -24.794272891626466,
-    "realized": -80837.4,
-    "floating": 6022.809120000036,
-    "n_closed": 4,
-    "wins": 2,
-    "wr": 50.0,
-    "fees_yuan": 779.4000000000001
+    "realized": -62214.799999999996,
+    "floating": 0,
+    "n_closed": 5,
+    "wins": 3,
+    "wr": 60.0,
+    "fees_yuan": 916.8000000000001
   },
   "trades": [
     {
@@ -76,20 +76,18 @@
       "lots": 1
     },
     {
-      "status": "持仓中",
+      "status": "已平仓",
       "side": "多",
       "entry_day": "2026-12-01",
       "entry": 6201.0,
-      "exit_day": null,
-      "exit": null,
-      "mark": 6231.8,
-      "stop": 5817.22,
-      "reason": "已持2天/最多3天",
-      "bars": 2,
-      "gross_pts": 30.800000000000182,
-      "fee_pts": 0.6859544,
-      "net_pts": 30.114045600000182,
-      "net_yuan": 6022.809120000036,
+      "exit_day": "2026-12-03",
+      "exit": 6294.8,
+      "reason": "时间退出",
+      "bars": 3,
+      "gross_pts": 93.8,
+      "fee_pts": 0.687,
+      "net_pts": 93.113,
+      "net_yuan": 18622.6,
       "lots": 1
     }
   ],
@@ -213,6 +211,12 @@
       "realized": -80837.0,
       "floating": 6023.0,
       "equity": 425185.0
+    },
+    {
+      "date": "2026-12-03",
+      "realized": -62215.0,
+      "floating": 0.0,
+      "equity": 437785.0
     }
   ]
 }
