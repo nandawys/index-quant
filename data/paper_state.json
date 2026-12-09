@@ -1401,5 +1401,52 @@
       "wr": 60.0,
       "fees_yuan": 916.8000000000001
     }
+  },
+  "2026-12-09": {
+    "PF_K_IM": {
+      "close": 6104.6,
+      "zsas": -0.1208,
+      "atr": 241.52,
+      "action_next": null,
+      "blocked": null,
+      "status": "空仓",
+      "hold": null,
+      "closed_today": [
+        {
+          "side": "空",
+          "entry": 6004.0,
+          "exit": 6104.6,
+          "reason": "时间退出",
+          "net_pts": -101.27799999999999
+        }
+      ],
+      "plan": null
+    },
+    "PF_K_IC": {
+      "close": 6475.0,
+      "zsas": 0.0624,
+      "atr": 222.61,
+      "action_next": null,
+      "blocked": null,
+      "status": "空仓",
+      "hold": null,
+      "closed_today": [],
+      "plan": null
+    },
+    "ledger": {
+      "start": "2026-11-05",
+      "capital": 500000.0,
+      "lots": 1,
+      "asof": "2026-12-09",
+      "equity": 417530.0,
+      "ret_pct": -16.493999999999996,
+      "mdd_pct": -26.585266141560602,
+      "realized": -82470.4,
+      "floating": 0,
+      "n_closed": 6,
+      "wins": 3,
+      "wr": 50.0,
+      "fees_yuan": 1052.4
+    }
   }
 }
